@@ -89,3 +89,15 @@ Short notes on what I tried, what broke, what I changed, and when AI was wrong.
 - looks_like_sequel guesses from the title (misses remakes, flags reboots). ...
 - Gross not adjusted for inflation; COVID years 2020-21 are unusual. ...
 - Other ideas: ...
+
+## Dec 14 - The real cause of the I/O errors
+- After deleting .venv, pytest still failed: test_omdb_runs hit the same
+  OSError [Errno 5], this time reading a cached file in cache/omdb/
+- So the venv was a symptom, not the cause
+- Real cause: the project was in iCloud Drive > Desktop. iCloud can keep
+  files only in the cloud, and Docker can't download them, so reads failed
+- Fix: moved the project to ~/Projects-Python/final-project (not synced),
+  deleted the old container in Docker Desktop, rebuilt the dev container
+- Result: all 19 tests pass
+- What I learned: ...
+
