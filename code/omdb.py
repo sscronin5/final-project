@@ -30,6 +30,18 @@ OMDB_URL = "https://www.omdbapi.com/"
 load_dotenv(ROOT / ".env")              # reads OMDB_API_KEY from the .env file
 API_KEY = os.getenv("OMDB_API_KEY")
 
+# Films whose Wikipedia title doesn't match OMDb's title, so the title search fails.
+# For these I looked the film up by its IMDb ID instead.
+# To find an ID: search the film on imdb.com - it's the tt... part of the page URL,
+# e.g. imdb.com/title/tt1234567/  ->  "tt1234567"
+TITLE_OVERRIDES = {
+    "Demon Slayer: Kimetsu no Yaiba – The Movie: Infinity Castle": "tt32820897",
+    "The Battle at Lake Changjin II": "tt16194408",
+    "Demon Slayer: Kimetsu no Yaiba Mugen Train": "tt11032374",
+    "Shock Wave 2": "tt9597838",
+    "The Wandering Earth 2": "tt13539646",
+}
+
 
 def clean_title(title: str) -> str:
     """Remove Wikipedia extras: footnotes like [a] or [12], and symbols like † * ‡ #."""
@@ -45,14 +57,12 @@ def cache_path(title: str, year: int) -> Path:
     return CACHE_DIR / f"{safe_name}_{year}.json"
 
 
-def fetch_movie(title: str, year: int) -> dict:
-    """Ask OMDb for one title + year. Use the cached answer if we already asked."""
-    path = cache_path(title, year)
+def call_omdb(params: dict, path: Path) -> dict:
+    """Ask OMDb one question. Use the cached answer in `path` if we already asked."""
     if path.exists():
         return json.loads(path.read_text())
 
-    params = {"apikey": API_KEY, "t": title, "y": year, "type": "movie"}
-    response = requests.get(OMDB_URL, params=params, timeout=30)
+    response = requests.get(OMDB_URL, params={"apikey": API_KEY, **params}, timeout=30)
     response.raise_for_status()
     data = response.json()
 
@@ -67,9 +77,24 @@ def fetch_movie(title: str, year: int) -> dict:
     return data
 
 
+def fetch_movie(title: str, year: int) -> dict:
+    """Look up a film by title + year."""
+    return call_omdb({"t": title, "y": year, "type": "movie"}, cache_path(title, year))
+
+
+def fetch_by_imdb_id(imdb_id: str) -> dict:
+    """Look up a film by its IMDb ID (used for the TITLE_OVERRIDES films)."""
+    return call_omdb({"i": imdb_id}, CACHE_DIR / f"{imdb_id}.json")
+
+
 def lookup_movie(title: str, year: int) -> dict:
-    """Try the box-office year first, then the year before
-    (films released in December often earn most of their money the next year)."""
+    """Use the IMDb ID if this film is in TITLE_OVERRIDES. Otherwise try the
+    box-office year first, then the year before (films released in December
+    often earn most of their money the next year)."""
+    imdb_id = TITLE_OVERRIDES.get(title, "")
+    if imdb_id.startswith("tt") and imdb_id[2:].isdigit():
+        return fetch_by_imdb_id(imdb_id)
+
     for try_year in (year, year - 1):
         data = fetch_movie(title, try_year)
         if data.get("Response") == "True":

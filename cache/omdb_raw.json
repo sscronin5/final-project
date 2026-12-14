@@ -4167,8 +4167,40 @@
     "wiki_year": 2019
   },
   {
-    "Response": "False",
-    "Error": "Movie not found!",
+    "Title": "Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train",
+    "Year": "2021",
+    "Rated": "R",
+    "Released": "23 Apr 2021",
+    "Runtime": "117 min",
+    "Genre": "Animation, Action, Adventure",
+    "Director": "Haruo Sotozaki",
+    "Writer": "Koyoharu Gotouge",
+    "Actors": "Natsuki Hanae, Akari Kit\u00f4, Yoshitsugu Matsuoka",
+    "Plot": "After his family was brutally murdered and his sister turned into a demon, Tanjiro Kamado's journey as a demon slayer began. Tanjiro and his comrades embark on a new mission aboard the Mugen Train, on track to despair.",
+    "Language": "Japanese",
+    "Country": "Japan",
+    "Awards": "6 wins & 6 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzEzYjhkYTctMWNmZS00MTc5LWI4OWUtZjFkNzNkYTNkMTJlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.2/10"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "72/100"
+      }
+    ],
+    "Metascore": "72",
+    "imdbRating": "8.2",
+    "imdbVotes": "103,692",
+    "imdbID": "tt11032374",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$49,888,550",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True",
     "wiki_title": "Demon Slayer: Kimetsu no Yaiba Mugen Train",
     "wiki_year": 2020
   },
@@ -4489,8 +4521,40 @@
     "wiki_year": 2020
   },
   {
-    "Response": "False",
-    "Error": "Movie not found!",
+    "Title": "Chak dan juen ga 2",
+    "Year": "2021",
+    "Rated": "N/A",
+    "Released": "22 Mar 2021",
+    "Runtime": "120 min",
+    "Genre": "Action, Crime, Thriller",
+    "Director": "Herman Yau",
+    "Writer": "Herman Yau, Erica Li, Eric Lee",
+    "Actors": "Andy Lau, Ching-Wan Lau, Ni Ni",
+    "Plot": "A terrorist expert in explosives, whose gang has been dismantled, seeks revenge. He threatens to blow up a Hong Kong tunnel with hundreds of hostages. The policeman who has already beaten him once must stop him again.",
+    "Language": "Cantonese, English, Mandarin",
+    "Country": "Hong Kong, China",
+    "Awards": "5 wins & 28 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMWI5N2FmYmQtZWQ3MS00YTY4LWFlOWMtNzIxMTBiMDI4NGZiXkEyXkFqcGc@._V1_QL75_UY562_CR10,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "6.5/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "85%"
+      }
+    ],
+    "Metascore": "N/A",
+    "imdbRating": "6.5",
+    "imdbVotes": "3,373",
+    "imdbID": "tt9597838",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "N/A",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True",
     "wiki_title": "Shock Wave 2",
     "wiki_year": 2020
   },
@@ -5235,8 +5299,36 @@
     "wiki_year": 2022
   },
   {
-    "Response": "False",
-    "Error": "Movie not found!",
+    "Title": "Water Gate Bridge",
+    "Year": "2022",
+    "Rated": "N/A",
+    "Released": "01 Feb 2022",
+    "Runtime": "153 min",
+    "Genre": "Action, Drama, History",
+    "Director": "Hark Tsui, Kaige Chen, Dante Lam",
+    "Writer": "Jianxin Huang, Xiaolong Lan, Xiaojiang Quji",
+    "Actors": "Jing Wu, Jackson Yee, Michael Koltes",
+    "Plot": "Sequel to \"The Battle at Lake Changjin\". Follows the Chinese People's Volunteers (CPV) soldiers on a new task, and now their battlefield is a crucial bridge on the retreat route of American troops.",
+    "Language": "Mandarin, English",
+    "Country": "China",
+    "Awards": "14 wins & 17 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDY3ODk4NWQtYjhjZC00OTM2LWEzYmUtY2IwYWE4ZWZmNGFlXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "5.6/10"
+      }
+    ],
+    "Metascore": "N/A",
+    "imdbRating": "5.6",
+    "imdbVotes": "1,779",
+    "imdbID": "tt16194408",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$117,294",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True",
     "wiki_title": "The Battle at Lake Changjin II",
     "wiki_year": 2022
   },
@@ -5615,8 +5707,44 @@
     "wiki_year": 2023
   },
   {
-    "Response": "False",
-    "Error": "Movie not found!",
+    "Title": "The Wandering Earth II",
+    "Year": "2023",
+    "Rated": "Not Rated",
+    "Released": "22 Jan 2023",
+    "Runtime": "173 min",
+    "Genre": "Action, Adventure, Drama",
+    "Director": "Frant Gwo",
+    "Writer": "Cixin Liu, Hongwei Wang, Yang Zhixue",
+    "Actors": "Jing Wu, Yi Sha, Yanmanzi Zhu",
+    "Plot": "Humans built huge engines on the surface of the earth to find a new home. But the road to the universe is perilous. In order to save earth, young people once again have to step forward to start a race against time for life and death.",
+    "Language": "Mandarin",
+    "Country": "China",
+    "Awards": "39 wins & 32 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzg5MTNkZGUtNGViNS00NzFlLTg1NDYtN2Y2NzY3NWNmNzg2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "6.7/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "83%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "56/100"
+      }
+    ],
+    "Metascore": "56",
+    "imdbRating": "6.7",
+    "imdbVotes": "16,762",
+    "imdbID": "tt13539646",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$5,023,132",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True",
     "wiki_title": "The Wandering Earth 2",
     "wiki_year": 2023
   },
@@ -6331,8 +6459,44 @@
     "wiki_year": 2025
   },
   {
-    "Response": "False",
-    "Error": "Movie not found!",
+    "Title": "Demon Slayer: Kimetsu No Yaiba Infinity Castle",
+    "Year": "2025",
+    "Rated": "R",
+    "Released": "12 Sep 2025",
+    "Runtime": "155 min",
+    "Genre": "Animation, Action, Adventure",
+    "Director": "Hikaru Kond\u00f4, Haruo Sotozaki",
+    "Writer": "Koyoharu Gotouge, Hikaru Kond\u00f4",
+    "Actors": "Zach Aguilar, Saeko Akiho, Yohei Azakami",
+    "Plot": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro and the Hashira face terrifying Upper Rank Hindi mein demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
+    "Language": "Japanese",
+    "Country": "Japan, United States",
+    "Awards": "12 wins & 10 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOGQ3YWUzYjEtMTJiYy00ZjQ0LWI0YjktYjhiNGVhNGExYTM3XkEyXkFqcGc@._V1_QL75_UX380_CR0,5,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "8.3/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "98%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "67/100"
+      }
+    ],
+    "Metascore": "67",
+    "imdbRating": "8.3",
+    "imdbVotes": "86,814",
+    "imdbID": "tt32820897",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$136,950,340",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True",
     "wiki_title": "Demon Slayer: Kimetsu no Yaiba \u2013 The Movie: Infinity Castle",
     "wiki_year": 2025
   },
