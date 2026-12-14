@@ -1,0 +1,161 @@
+year,rank,title,distributor,worldwide_gross,omdb_title,omdb_year,imdb_id,imdb_rating,imdb_votes,metacritic,rotten_tomatoes,runtime_min,genre,rated,director,primary_genre,looks_like_sequel
+2010,1,Toy Story 3,Disney,1066969703.0,Toy Story 3,2010,tt0435761,8.3,992912.0,92.0,98.0,103.0,"Animation, Adventure, Comedy",G,Lee Unkrich,Animation,True
+2010,2,Alice in Wonderland,Disney,1025467110.0,Alice in Wonderland,2010,tt1014759,6.4,473243.0,53.0,51.0,108.0,"Adventure, Family, Fantasy",PG,Tim Burton,Adventure,False
+2010,3,Harry Potter and the Deathly Hallows – Part 1,Warner Bros.,960897696.0,Harry Potter and the Deathly Hallows: Part 1,2010,tt0926084,7.7,676561.0,65.0,77.0,146.0,"Adventure, Family, Fantasy",PG-13,David Yates,Adventure,True
+2010,4,Inception,Warner Bros.,828258695.0,Inception,2010,tt1375666,8.8,2877173.0,74.0,86.0,148.0,"Adventure, Sci-Fi, Thriller",PG-13,Christopher Nolan,Adventure,False
+2010,5,Shrek Forever After,Paramount,752600867.0,Shrek Forever After,2010,tt0892791,6.4,250316.0,58.0,58.0,93.0,"Animation, Adventure, Comedy",PG,Mike Mitchell,Animation,False
+2010,6,The Twilight Saga: Eclipse,Summit,698491347.0,The Twilight Saga: Eclipse,2010,tt1325004,5.1,286591.0,58.0,46.0,124.0,"Action, Adventure, Drama",PG-13,David Slade,Action,True
+2010,7,Iron Man 2,Paramount,623933331.0,Iron Man 2,2010,tt1228705,6.9,960386.0,57.0,72.0,124.0,"Action, Sci-Fi",PG-13,Jon Favreau,Action,True
+2010,8,Tangled,Disney,592461732.0,Tangled,2010,tt0398286,7.7,555131.0,71.0,89.0,100.0,"Animation, Adventure, Comedy",PG,"Nathan Greno, Byron Howard",Animation,False
+2010,9,Despicable Me,Universal,543113985.0,Despicable Me,2010,tt1323594,7.6,641840.0,72.0,80.0,95.0,"Animation, Adventure, Comedy",PG,"Pierre Coffin, Chris Renaud",Animation,False
+2010,10,How to Train Your Dragon,Paramount,494878759.0,How to Train Your Dragon,2010,tt0892769,8.1,910697.0,75.0,99.0,98.0,"Animation, Action, Adventure",PG,"Dean DeBlois, Chris Sanders",Animation,False
+2011,1,Harry Potter and the Deathly Hallows – Part 2,Warner Bros.,1341511219.0,Harry Potter and the Deathly Hallows: Part 2,2011,tt1201607,8.1,1065238.0,85.0,96.0,130.0,"Adventure, Family, Fantasy",PG-13,David Yates,Adventure,True
+2011,2,Transformers: Dark of the Moon,Paramount,1123794079.0,Transformers: Dark of the Moon,2011,tt1399103,6.2,461159.0,42.0,35.0,154.0,"Action, Adventure, Comedy",PG-13,Michael Bay,Action,True
+2011,3,Pirates of the Caribbean: On Stranger Tides,Disney,1045713802.0,Pirates of the Caribbean: On Stranger Tides,2011,tt1298650,6.6,615709.0,45.0,32.0,136.0,"Action, Adventure, Fantasy",PG-13,Rob Marshall,Action,True
+2011,4,The Twilight Saga: Breaking Dawn – Part 1,Summit,712205856.0,The Twilight Saga: Breaking Dawn - Part 1,2011,tt1324999,5.0,277647.0,45.0,25.0,117.0,"Adventure, Drama, Fantasy",PG-13,Bill Condon,Adventure,True
+2011,5,Mission: Impossible – Ghost Protocol,Paramount,694713380.0,Mission: Impossible - Ghost Protocol,2011,tt1229238,7.4,570369.0,73.0,93.0,132.0,"Action, Adventure, Thriller",PG-13,Brad Bird,Action,True
+2011,6,Kung Fu Panda 2,Paramount,665692281.0,Kung Fu Panda 2,2011,tt1302011,7.3,364674.0,67.0,82.0,90.0,"Animation, Action, Adventure",PG,Jennifer Yuh Nelson,Animation,True
+2011,7,Fast Five,Universal,626137675.0,Fast Five,2011,tt1596343,7.3,439269.0,66.0,77.0,130.0,"Action, Crime, Thriller",PG-13,Justin Lin,Action,False
+2011,8,The Hangover Part II,Warner Bros.,586764305.0,The Hangover Part II,2011,tt1411697,6.5,587261.0,44.0,35.0,102.0,Comedy,R,Todd Phillips,Comedy,True
+2011,9,The Smurfs,Sony,563749323.0,The Smurfs,2011,tt0472181,5.4,106158.0,30.0,21.0,103.0,"Animation, Adventure, Comedy",PG,Raja Gosnell,Animation,False
+2011,10,Cars 2,Disney,559852396.0,Cars 2,2011,tt1216475,6.2,265155.0,57.0,40.0,106.0,"Animation, Adventure, Comedy",G,"John Lasseter, Bradford Lewis",Animation,True
+2012,1,The Avengers,Disney,1518812988.0,The Avengers,2012,tt0848228,8.0,1586756.0,69.0,91.0,143.0,"Action, Sci-Fi",PG-13,Joss Whedon,Action,False
+2012,2,Skyfall,Sony / MGM,1108561013.0,Skyfall,2012,tt1074638,7.8,781549.0,81.0,92.0,143.0,"Action, Adventure, Thriller",PG-13,Sam Mendes,Action,False
+2012,3,The Dark Knight Rises,Warner Bros.,1081041287.0,The Dark Knight Rises,2012,tt1345836,8.4,2031896.0,78.0,87.0,164.0,"Crime, Thriller",PG-13,Christopher Nolan,Crime,False
+2012,4,The Hobbit: An Unexpected Journey,Warner Bros. / MGM,1017003568.0,The Hobbit: An Unexpected Journey,2012,tt0903624,7.8,938759.0,58.0,64.0,169.0,"Adventure, Fantasy",PG-13,Peter Jackson,Adventure,True
+2012,5,Ice Age: Continental Drift,20th Century Fox,877244782.0,Ice Age: Continental Drift,2012,tt1667889,6.5,246902.0,49.0,37.0,88.0,"Animation, Adventure, Comedy",PG,"Steve Martino, Michael Thurmeier",Animation,True
+2012,6,The Twilight Saga: Breaking Dawn – Part 2,Lionsgate,829746820.0,The Twilight Saga: Breaking Dawn - Part 2,2012,tt1673434,5.6,286578.0,52.0,49.0,115.0,"Adventure, Drama, Fantasy",PG-13,Bill Condon,Adventure,True
+2012,7,The Amazing Spider-Man,Sony,757930663.0,The Amazing Spider-Man,2012,tt0948470,7.0,790236.0,66.0,71.0,136.0,"Action, Sci-Fi",PG-13,Marc Webb,Action,False
+2012,8,Madagascar 3: Europe's Most Wanted,Paramount,746921274.0,Madagascar 3: Europe's Most Wanted,2012,tt1277953,6.8,221862.0,60.0,77.0,93.0,"Animation, Adventure, Comedy",PG,"Eric Darnell, Tom McGrath, Conrad Vernon",Animation,True
+2012,9,The Hunger Games,Lionsgate,694394724.0,The Hunger Games,2012,tt1392170,7.2,1097159.0,68.0,85.0,142.0,"Action, Adventure, Sci-Fi",PG-13,Gary Ross,Action,False
+2012,10,Men in Black 3,Sony,654213485.0,Men in Black 3,2012,tt1409024,6.8,416590.0,58.0,67.0,106.0,"Action, Adventure, Comedy",PG-13,Barry Sonnenfeld,Action,True
+2013,1,Frozen,Disney,1280802282.0,Frozen,2013,tt2294629,7.4,722633.0,75.0,89.0,102.0,"Animation, Adventure, Comedy",PG,"Chris Buck, Jennifer Lee",Animation,False
+2013,2,Iron Man 3,Disney,1214811252.0,Iron Man 3,2013,tt1300854,7.1,986735.0,62.0,79.0,130.0,"Action, Adventure",PG-13,Shane Black,Action,True
+2013,3,Despicable Me 2,Universal,970766005.0,Despicable Me 2,2013,tt1690953,7.3,466307.0,62.0,75.0,98.0,"Animation, Adventure, Comedy",PG,"Pierre Coffin, Chris Renaud",Animation,True
+2013,4,The Hobbit: The Desolation of Smaug,Warner Bros.,958366855.0,The Hobbit: The Desolation of Smaug,2013,tt1170358,7.8,762803.0,66.0,74.0,161.0,"Adventure, Fantasy",PG-13,Peter Jackson,Adventure,True
+2013,5,The Hunger Games: Catching Fire,Lionsgate,865011746.0,The Hunger Games: Catching Fire,2013,tt1951264,7.5,784571.0,76.0,90.0,146.0,"Action, Adventure, Romance",PG-13,Francis Lawrence,Action,True
+2013,6,Fast & Furious 6,Universal,788679850.0,Fast & Furious 6,2013,tt1905041,7.0,445319.0,61.0,71.0,130.0,"Action, Thriller",PG-13,Justin Lin,Action,True
+2013,7,Monsters University,Disney,743559607.0,Monsters University,2013,tt1453405,7.2,432011.0,65.0,80.0,104.0,"Animation, Adventure, Comedy",G,Dan Scanlon,Animation,False
+2013,8,Gravity,Warner Bros.,723192705.0,Gravity,2013,tt1454468,7.7,907621.0,96.0,96.0,91.0,"Drama, Sci-Fi, Thriller",PG-13,Alfonso Cuarón,Drama,False
+2013,9,Man of Steel,Warner Bros.,670145518.0,Man of Steel,2013,tt0770828,7.1,878332.0,55.0,57.0,143.0,"Action, Adventure, Sci-Fi",PG-13,Zack Snyder,Action,False
+2013,10,Thor: The Dark World,Disney,644783140.0,Thor: The Dark World,2013,tt1981115,6.7,794501.0,54.0,67.0,112.0,"Action, Adventure, Fantasy",PG-13,Alan Taylor,Action,True
+2014,1,Transformers: Age of Extinction,Paramount,1104054072.0,Transformers: Age of Extinction,2014,tt2109248,5.6,354205.0,32.0,18.0,165.0,"Action, Adventure, Comedy",PG-13,Michael Bay,Action,True
+2014,2,The Hobbit: The Battle of the Five Armies,Warner Bros.,962201338.0,The Hobbit: The Battle of the Five Armies,2014,tt2310332,7.4,626687.0,59.0,59.0,144.0,"Adventure, Fantasy",R,Peter Jackson,Adventure,True
+2014,3,Guardians of the Galaxy,Disney,772776600.0,Guardians of the Galaxy,2014,tt2015381,8.0,1387854.0,76.0,91.0,121.0,"Action, Adventure, Comedy",PG-13,James Gunn,Action,False
+2014,4,Maleficent,Disney,758410378.0,Maleficent,2014,tt1587310,6.9,428602.0,56.0,54.0,97.0,"Adventure, Drama, Family",PG,Robert Stromberg,Adventure,False
+2014,5,The Hunger Games: Mockingjay – Part 1,Lionsgate,755356711.0,The Hunger Games: Mockingjay - Part 1,2014,tt1951265,6.6,555128.0,64.0,70.0,123.0,"Action, Adventure, Sci-Fi",PG-13,Francis Lawrence,Action,True
+2014,6,X-Men: Days of Future Past,20th Century Fox,746045700.0,X-Men: Days of Future Past,2014,tt1877832,7.9,799324.0,75.0,90.0,132.0,"Action, Adventure, Sci-Fi",PG-13,Bryan Singer,Action,True
+2014,7,Captain America: The Winter Soldier,Disney,714421503.0,Captain America: The Winter Soldier,2014,tt1843866,7.7,992423.0,70.0,90.0,136.0,"Action, Adventure, Sci-Fi",PG-13,"Anthony Russo, Joe Russo",Action,True
+2014,8,Dawn of the Planet of the Apes,20th Century Fox,710644566.0,Dawn of the Planet of the Apes,2014,tt2103281,7.6,515836.0,79.0,91.0,130.0,"Action, Adventure, Drama",PG-13,Matt Reeves,Action,False
+2014,9,The Amazing Spider-Man 2,Sony,708982323.0,The Amazing Spider-Man 2,2014,tt1872181,6.6,610445.0,53.0,51.0,142.0,"Action, Adventure, Sci-Fi",PG-13,Marc Webb,Action,True
+2014,10,Interstellar,Paramount / Warner Bros.,677896797.0,Interstellar,2014,tt0816692,8.7,2617722.0,74.0,73.0,169.0,"Adventure, Sci-Fi",PG-13,Christopher Nolan,Adventure,False
+2015,1,Star Wars: The Force Awakens,Disney,2068223624.0,Star Wars: The Force Awakens,2015,tt29895037,5.8,347.0,,93.0,,"Action, Adventure, Fantasy",N/A,N/A,Action,True
+2015,2,Jurassic World,Universal,1671537444.0,Jurassic World,2015,tt0369610,6.9,739241.0,59.0,72.0,124.0,"Action, Adventure, Sci-Fi",PG-13,Colin Trevorrow,Action,False
+2015,3,Furious 7,Universal,1515341399.0,Furious 7,2015,tt2820852,7.1,445662.0,67.0,81.0,137.0,"Action, Adventure, Thriller",PG-13,James Wan,Action,True
+2015,4,Avengers: Age of Ultron,Disney,1402809540.0,Avengers: Age of Ultron,2015,tt2395427,7.3,1025372.0,66.0,75.0,141.0,"Action, Adventure, Sci-Fi",PG-13,Joss Whedon,Action,True
+2015,5,Minions,Universal,1159398397.0,Minions,2015,tt2293640,6.4,290859.0,56.0,55.0,91.0,"Animation, Adventure, Comedy",PG,"Kyle Balda, Pierre Coffin",Animation,False
+2015,6,Spectre,Sony,880674609.0,Spectre,2015,tt2379713,6.8,502552.0,60.0,63.0,148.0,"Action, Adventure, Thriller",PG-13,Sam Mendes,Action,False
+2015,7,Inside Out,Disney,858811174.0,Inside Out,2015,tt2096673,8.1,935063.0,94.0,98.0,95.0,"Animation, Adventure, Comedy",PG,"Ronnie Del Carmen, Pete Docter",Animation,False
+2015,8,Mission: Impossible – Rogue Nation,Paramount,682714267.0,Mission: Impossible - Rogue Nation,2015,tt2381249,7.4,450701.0,75.0,94.0,131.0,"Action, Adventure, Thriller",PG-13,Christopher McQuarrie,Action,True
+2015,9,The Hunger Games: Mockingjay – Part 2,Lionsgate,653428261.0,The Hunger Games: Mockingjay - Part 2,2015,tt1951266,6.6,422708.0,65.0,70.0,137.0,"Action, Adventure, Sci-Fi",PG-13,Francis Lawrence,Action,True
+2015,10,The Martian,20th Century Fox,630161890.0,The Martian,2015,tt3659388,8.0,1032684.0,80.0,91.0,144.0,"Adventure, Drama, Sci-Fi",PG-13,Ridley Scott,Adventure,False
+2016,1,Captain America: Civil War,Disney,1153296293.0,Captain America: Civil War,2016,tt3498820,7.8,952385.0,75.0,90.0,147.0,"Action, Sci-Fi",PG-13,"Anthony Russo, Joe Russo",Action,True
+2016,2,Rogue One: A Star Wars Story,Disney,1056057273.0,Rogue One: A Star Wars Story,2016,tt3748528,7.8,767084.0,65.0,84.0,133.0,"Action, Adventure, Sci-Fi",PG-13,Gareth Edwards,Action,True
+2016,3,Finding Dory,Disney,1029266989.0,Finding Dory,2016,tt2277860,7.2,340817.0,77.0,94.0,97.0,"Animation, Adventure, Comedy",PG,"Angus MacLane, Andrew Stanton",Animation,False
+2016,4,Zootopia,Disney,1023784195.0,Zootopia,2016,tt2948356,8.0,651181.0,78.0,98.0,108.0,"Animation, Action, Adventure",PG,"Jared Bush, Byron Howard, Rich Moore",Animation,False
+2016,5,The Jungle Book,Disney,966550600.0,The Jungle Book,2016,tt3040964,7.3,308407.0,77.0,94.0,106.0,"Animation, Action, Adventure",PG,Jon Favreau,Animation,False
+2016,6,The Secret Life of Pets,Universal,875457937.0,The Secret Life of Pets,2016,tt2709768,6.5,239577.0,61.0,71.0,86.0,"Animation, Adventure, Comedy",PG,Chris Renaud,Animation,False
+2016,7,Batman v Superman: Dawn of Justice,Warner Bros.,874360194.0,Batman v Superman: Dawn of Justice,2016,tt2975590,6.4,800379.0,44.0,28.0,151.0,Sci-Fi,R,Zack Snyder,Sci-Fi,True
+2016,8,Fantastic Beasts and Where to Find Them,Warner Bros.,814037575.0,Fantastic Beasts and Where to Find Them,2016,tt3183660,7.2,546376.0,66.0,74.0,132.0,"Adventure, Family, Fantasy",PG-13,David Yates,Adventure,False
+2016,9,Deadpool,20th Century Fox,782612155.0,Deadpool,2016,tt1431045,8.0,1274602.0,65.0,85.0,108.0,"Action, Comedy, Sci-Fi",R,Tim Miller,Action,False
+2016,10,Suicide Squad,Warner Bros.,746846894.0,Suicide Squad,2016,tt1386697,5.9,768037.0,40.0,26.0,123.0,"Action, Adventure, Fantasy",PG-13,David Ayer,Action,False
+2017,1,Star Wars: The Last Jedi,Disney,1332539889.0,Star Wars: The Last Jedi Cast Live Q&A,2017,tt7769872,4.0,74.0,,,26.0,"Short, Talk-Show",N/A,N/A,Short,True
+2017,2,Beauty and the Beast,Disney,1263521126.0,Beauty and the Beast,2017,tt2771200,7.1,363394.0,65.0,71.0,129.0,"Adventure, Family, Fantasy",PG,Bill Condon,Adventure,False
+2017,3,The Fate of the Furious,Universal,1236005118.0,The Fate of the Furious,2017,tt4630562,6.6,279281.0,56.0,67.0,136.0,"Action, Crime, Thriller",PG-13,F. Gary Gray,Action,False
+2017,4,Despicable Me 3,Universal,1034799409.0,Despicable Me 3,2017,tt3469046,6.3,186703.0,49.0,58.0,90.0,"Animation, Adventure, Comedy",PG,"Kyle Balda, Pierre Coffin, Eric Guillon",Animation,True
+2017,5,Jumanji: Welcome to the Jungle,Sony,962077546.0,Jumanji: Welcome to the Jungle,2017,tt2283362,6.9,513360.0,58.0,76.0,119.0,"Action, Adventure, Comedy",PG-13,Jake Kasdan,Action,True
+2017,6,Spider-Man: Homecoming,Sony,880166924.0,Spider-Man: Homecoming,2017,tt2250912,7.4,847309.0,73.0,92.0,133.0,"Action, Adventure, Sci-Fi",PG-13,Jon Watts,Action,True
+2017,7,Wolf Warrior 2,United Entertainment,870325439.0,Wolf Warrior 2,2017,tt7131870,5.9,9726.0,44.0,67.0,123.0,"Action, Adventure, Drama",Not Rated,Jing Wu,Action,True
+2017,8,Guardians of the Galaxy Vol. 2,Disney,869087963.0,Guardians of the Galaxy: Vol. 2,2017,tt3896198,7.6,849165.0,67.0,85.0,136.0,"Action, Adventure, Comedy",PG-13,James Gunn,Action,True
+2017,9,Thor: Ragnarok,Disney,853983911.0,Thor: Ragnarok,2017,tt3501632,7.9,915976.0,74.0,93.0,130.0,"Action, Adventure, Comedy",PG-13,Taika Waititi,Action,True
+2017,10,Wonder Woman,Warner Bros.,822303505.0,Wonder Woman,2017,tt0451279,7.3,742774.0,76.0,93.0,141.0,"Action, Adventure, Fantasy",PG-13,Patty Jenkins,Action,False
+2018,1,Avengers: Infinity War,Disney,2048359754.0,Avengers: Infinity War,2018,tt4154756,8.4,1415759.0,68.0,85.0,149.0,"Action, Adventure, Sci-Fi",PG-13,"Anthony Russo, Joe Russo",Action,True
+2018,2,Black Panther,Disney,1347597973.0,Black Panther,2018,tt1825683,7.3,933856.0,88.0,96.0,134.0,"Action, Adventure, Sci-Fi",PG-13,Ryan Coogler,Action,False
+2018,3,Jurassic World: Fallen Kingdom,Universal,1308467944.0,Jurassic World: Fallen Kingdom,2018,tt4881806,6.2,387650.0,51.0,47.0,128.0,"Action, Adventure, Sci-Fi",PG-13,J.A. Bayona,Action,True
+2018,4,Incredibles 2,Disney,1242805359.0,Incredibles 2,2018,tt3606756,7.5,378710.0,80.0,93.0,118.0,"Animation, Action, Adventure",PG,Brad Bird,Animation,True
+2018,5,Aquaman,Warner Bros.,1148528393.0,Aquaman,2018,tt1477834,6.8,560880.0,55.0,65.0,143.0,"Action, Adventure, Fantasy",PG-13,James Wan,Action,False
+2018,6,Bohemian Rhapsody,20th Century Fox,911027169.0,Bohemian Rhapsody,2018,tt1727824,7.9,655613.0,49.0,60.0,134.0,"Biography, Drama, Music",PG-13,Bryan Singer,Biography,False
+2018,7,Venom,Sony,856085151.0,Venom,2018,tt1270797,6.6,618686.0,35.0,31.0,112.0,"Action, Adventure, Sci-Fi",PG-13,Ruben Fleischer,Action,False
+2018,8,Mission: Impossible – Fallout,Paramount,791115104.0,Mission: Impossible - Fallout,2018,tt4912910,7.7,425649.0,87.0,98.0,147.0,"Action, Adventure, Thriller",PG-13,Christopher McQuarrie,Action,True
+2018,9,Deadpool 2,20th Century Fox,785896609.0,Deadpool 2,2018,tt5463162,7.6,758600.0,66.0,83.0,119.0,"Action, Adventure, Comedy",R,David Leitch,Action,True
+2018,10,Fantastic Beasts: The Crimes of Grindelwald,Warner Bros.,654855901.0,Fantastic Beasts: The Crimes of Grindelwald,2018,tt4123430,6.5,335713.0,52.0,36.0,134.0,"Adventure, Family, Fantasy",PG-13,David Yates,Adventure,True
+2019,1,Avengers: Endgame,Disney,2799439100.0,Avengers: Endgame,2019,tt4154796,8.4,1497908.0,78.0,94.0,181.0,"Action, Adventure, Sci-Fi",PG-13,"Anthony Russo, Joe Russo",Action,True
+2019,2,The Lion King,Disney,1656943394.0,The Lion King,2019,tt6105098,6.8,296221.0,55.0,52.0,118.0,"Animation, Adventure, Drama",PG,Jon Favreau,Animation,False
+2019,3,Frozen 2,Disney,1450026933.0,Frozen 2 - Priyanka Chopra Jonas and Parineeti Chopra - Promo,2019,tt13138624,3.9,31.0,,,,Short,N/A,Neha Lohia,Short,True
+2019,4,Spider-Man: Far From Home,Sony,1131927996.0,Spider-Man: Far from Home,2019,tt6320628,7.3,679031.0,69.0,91.0,129.0,"Action, Adventure, Comedy",PG-13,Jon Watts,Action,True
+2019,5,Captain Marvel,Disney,1128274794.0,Captain Marvel,2019,tt4154664,6.7,675018.0,64.0,79.0,123.0,"Action, Adventure, Sci-Fi",PG-13,"Anna Boden, Ryan Fleck",Action,False
+2019,6,Joker,Warner Bros.,1078751311.0,Joker,2019,tt7286456,8.3,1729763.0,59.0,68.0,122.0,Drama,R,Todd Phillips,Drama,False
+2019,7,Star Wars: The Rise of Skywalker,Disney,1074144248.0,Live from the Red Carpet of Star Wars: The Rise of Skywalker,2019,tt11464830,,,,,126.0,N/A,N/A,Steve Meyer,N/A,True
+2019,8,Toy Story 4,Disney,1073841294.0,Toy Story 4,2019,tt1979376,7.6,331377.0,84.0,96.0,100.0,"Animation, Adventure, Comedy",G,Josh Cooley,Animation,True
+2019,9,Aladdin,Disney,1050693953.0,Aladdin,2019,tt6139732,6.9,320147.0,53.0,57.0,128.0,"Adventure, Comedy, Family",PG,Guy Ritchie,Adventure,False
+2019,10,Jumanji: The Next Level,Sony,801693929.0,Jumanji: The Next Level,2019,tt7975244,6.6,326057.0,58.0,71.0,123.0,"Action, Adventure, Comedy",PG-13,Jake Kasdan,Action,True
+2020,1,Demon Slayer: Kimetsu no Yaiba Mugen Train,Toho / Aniplex,507127293.0,Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train,2021,tt11032374,8.2,103692.0,72.0,,117.0,"Animation, Action, Adventure",R,Haruo Sotozaki,Animation,True
+2020,2,The Eight Hundred,CMC Pictures,461421559.0,The Eight Hundred,2020,tt7294150,6.7,8608.0,64.0,89.0,149.0,"Action, Drama, History",Not Rated,Guan Hu,Action,False
+2020,3,"My People, My Homeland",China Lion,433241288.0,"My People, My Homeland",2020,tt12363162,6.4,1274.0,,,153.0,Drama,N/A,"Sicheng Chen, Chao Deng, Hao Ning",Drama,False
+2020,4,Bad Boys for Life,Sony,426505244.0,Bad Boys for Life,2020,tt1502397,6.5,199973.0,59.0,76.0,124.0,"Action, Comedy, Crime",R,"Adil El Arbi, Bilall Fallah",Action,False
+2020,5,Tenet,Warner Bros.,365309519.0,Tenet,2020,tt6723592,7.3,716637.0,69.0,70.0,150.0,"Action, Sci-Fi, Thriller",PG-13,Christopher Nolan,Action,False
+2020,6,Sonic the Hedgehog,Paramount,319715683.0,Sonic the Hedgehog,2020,tt3794354,6.5,197116.0,47.0,64.0,99.0,"Action, Adventure, Comedy",PG,Jeff Fowler,Action,False
+2020,7,Dolittle,Universal,251410631.0,Dolittle,2020,tt6673612,5.6,80648.0,26.0,15.0,101.0,"Adventure, Comedy, Family",PG,Stephen Gaghan,Adventure,False
+2020,8,Jiang Ziya,Beijing Enlight,243883429.0,Jiang Ziya,2020,tt11177804,6.6,3012.0,,83.0,110.0,"Animation, Action, Adventure",TV-PG,"Teng Cheng, Li Wei",Animation,False
+2020,9,A Little Red Flower,HG Entertainment,238600000.0,A Little Red Flower,2020,tt12497408,6.7,1272.0,,,122.0,"Drama, Family",N/A,Yan Han,Drama,False
+2020,10,Shock Wave 2,Universe Films,226400000.0,Chak dan juen ga 2,2021,tt9597838,6.5,3373.0,,85.0,120.0,"Action, Crime, Thriller",N/A,Herman Yau,Action,True
+2021,1,Spider-Man: No Way Home,Sony,1921426073.0,Spider-Man: No Way Home,2021,tt10872600,8.1,1079733.0,71.0,93.0,148.0,"Action, Adventure, Fantasy",PG-13,Jon Watts,Action,True
+2021,2,The Battle at Lake Changjin,Bona,909596236.0,The Battle at Lake Changjin,2021,tt13462900,5.5,4941.0,,36.0,176.0,"Action, Drama, History",Not Rated,"Kaige Chen, Jianxin Huang, Dante Lam",Action,False
+2021,3,"Hi, Mom",Lian Ray,841674419.0,"Hi, Mom",2021,tt13364790,6.9,3795.0,,,128.0,"Comedy, Drama, Fantasy",N/A,Ling Jia,Comedy,False
+2021,4,No Time to Die,MGM / Universal,774253007.0,No Time to Die,2021,tt2382320,7.3,495497.0,68.0,83.0,163.0,"Action, Adventure, Thriller",PG-13,Cary Joji Fukunaga,Action,False
+2021,5,F9,Universal,726229501.0,F9: The Fast Saga,2021,tt5433138,5.2,184654.0,58.0,59.0,143.0,"Action, Crime, Thriller",PG-13,Justin Lin,Action,False
+2021,6,Detective Chinatown 3,Warner Bros. / Wanda,686257563.0,Detective Chinatown 3,2021,tt10370822,5.6,3157.0,,60.0,136.0,"Action, Adventure, Comedy",R,Sicheng Chen,Action,True
+2021,7,Venom: Let There Be Carnage,Sony,506863592.0,Venom: Let There Be Carnage,2021,tt7097896,5.9,312575.0,49.0,58.0,97.0,"Action, Adventure, Crime",PG-13,Andy Serkis,Action,True
+2021,8,Godzilla vs. Kong,Warner Bros. / Toho,470116094.0,Godzilla vs. Kong,2021,tt5034838,6.3,271588.0,59.0,75.0,113.0,"Action, Sci-Fi, Thriller",PG-13,Adam Wingard,Action,False
+2021,9,Shang-Chi and the Legend of the Ten Rings,Disney,432243292.0,Shang-Chi and the Legend of the Ten Rings,2021,tt9376612,7.3,501544.0,71.0,92.0,132.0,"Action, Adventure, Fantasy",PG-13,Destin Daniel Cretton,Action,False
+2021,10,Dune,Warner Bros.,411000000.0,Dune,2021,tt1160419,8.0,1094313.0,74.0,83.0,155.0,"Action, Adventure, Drama",PG-13,Denis Villeneuve,Action,False
+2022,1,Avatar: The Way of Water,20th Century,2320250281.0,Avatar: The Way of Water,2022,tt1630029,7.5,649427.0,67.0,76.0,192.0,"Action, Adventure, Fantasy",PG-13,James Cameron,Action,True
+2022,2,Top Gun: Maverick,Paramount,1495696292.0,Top Gun: Maverick,2022,tt1745960,8.2,908768.0,78.0,96.0,130.0,"Action, Drama",PG-13,Joseph Kosinski,Action,True
+2022,3,Jurassic World Dominion,Universal,1001978080.0,Jurassic World: Dominion,2022,tt8041270,5.6,252135.0,38.0,28.0,147.0,"Action, Adventure, Sci-Fi",PG-13,Colin Trevorrow,Action,False
+2022,4,Doctor Strange in the Multiverse of Madness,Disney,955775804.0,Doctor Strange in the Multiverse of Madness,2022,tt9419884,6.8,562432.0,60.0,73.0,126.0,"Action, Adventure, Fantasy",PG-13,Sam Raimi,Action,False
+2022,5,Minions: The Rise of Gru,Universal,940628210.0,Minions: The Rise of Gru,2022,tt5113044,6.5,109659.0,56.0,70.0,87.0,"Animation, Adventure, Comedy",PG,"Brad Ableson, Kyle Balda, Jonathan del Val",Animation,True
+2022,6,Black Panther: Wakanda Forever,Disney,859208836.0,Black Panther: Wakanda Forever,2022,tt9114286,6.6,403523.0,67.0,84.0,161.0,"Action, Adventure, Drama",PG-13,Ryan Coogler,Action,True
+2022,7,The Batman,Warner Bros.,772245583.0,The Batman,2022,tt1877830,7.8,952400.0,72.0,85.0,176.0,"Action, Crime, Mystery",PG-13,Matt Reeves,Action,False
+2022,8,Thor: Love and Thunder,Disney,760928081.0,Thor: Love and Thunder,2022,tt10648342,6.1,476437.0,57.0,64.0,118.0,"Action, Adventure, Comedy",PG-13,Taika Waititi,Action,True
+2022,9,The Battle at Lake Changjin II,Bona,626571697.0,Water Gate Bridge,2022,tt16194408,5.6,1779.0,,,153.0,"Action, Drama, History",N/A,"Hark Tsui, Kaige Chen, Dante Lam",Action,True
+2022,10,Puss in Boots: The Last Wish,Universal,485261639.0,Puss in Boots: The Last Wish,2022,tt3915174,7.9,232385.0,73.0,,102.0,"Animation, Action, Adventure",PG,"Joel Crawford, Januel P. Mercado",Animation,True
+2023,1,Barbie,Warner Bros.,1448232531.0,Barbie,2023,tt1517268,6.8,707713.0,80.0,88.0,114.0,"Adventure, Comedy, Fantasy",PG-13,Greta Gerwig,Adventure,False
+2023,2,The Super Mario Bros. Movie,Universal,1360847665.0,The Super Mario Bros. Movie,2023,tt6718170,7.0,304800.0,46.0,58.0,92.0,"Animation, Adventure, Comedy",PG,"Aaron Horvath, Michael Jelenic, Pierre Leduc",Animation,False
+2023,3,Oppenheimer,Universal,975811333.0,Oppenheimer,2023,tt15398776,8.2,1103487.0,90.0,93.0,180.0,"Biography, Drama, History",R,Christopher Nolan,Biography,False
+2023,4,Guardians of the Galaxy Vol. 3,Disney,845555777.0,Guardians of the Galaxy Vol. 3,2023,tt6791350,7.9,489901.0,64.0,82.0,150.0,"Action, Adventure, Comedy",PG-13,James Gunn,Action,True
+2023,5,Fast X,Universal,714875015.0,Fast X,2023,tt5433140,5.7,150748.0,56.0,56.0,141.0,"Action, Adventure, Crime",PG-13,Louis Leterrier,Action,False
+2023,6,Spider-Man: Across the Spider-Verse,Sony,690824738.0,Spider-Man: Across the Spider-Verse,2023,tt9362722,8.5,556793.0,86.0,95.0,140.0,"Animation, Action, Adventure",PG,"Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",Animation,True
+2023,7,Full River Red,China Film Group,670491959.0,Full River Red,2023,tt21148018,6.4,4136.0,75.0,95.0,159.0,"Comedy, Drama, History",Not Rated,Yimou Zhang,Comedy,False
+2023,8,Wonka,Warner Bros.,634681815.0,Wonka,2023,tt6166392,6.9,197868.0,66.0,82.0,116.0,"Adventure, Comedy, Drama",PG,Paul King,Adventure,False
+2023,9,The Wandering Earth 2,China Film Group,615023132.0,The Wandering Earth II,2023,tt13539646,6.7,16762.0,56.0,83.0,173.0,"Action, Adventure, Drama",Not Rated,Frant Gwo,Action,True
+2023,10,Mission: Impossible – Dead Reckoning Part One,Paramount,571125435.0,Mission: Impossible - Dead Reckoning Part One,2023,tt9603212,7.6,333772.0,81.0,96.0,163.0,"Action, Adventure, Thriller",PG-13,Christopher McQuarrie,Action,True
+2024,1,Inside Out 2,Disney,1698863816.0,Inside Out 2,2024,tt22022452,7.5,261682.0,73.0,91.0,96.0,"Animation, Adventure, Comedy",PG,Kelsey Mann,Animation,True
+2024,2,Deadpool & Wolverine,Disney,1338073645.0,Deadpool & Wolverine,2024,tt6263850,7.5,597003.0,56.0,77.0,128.0,"Action, Adventure, Comedy",R,Shawn Levy,Action,False
+2024,3,Moana 2,Disney,1059242164.0,Moana 2,2024,tt13622970,6.3,131716.0,58.0,61.0,100.0,"Animation, Adventure, Comedy",PG,"David G. Derrick Jr., Jason Hand, Dana Ledoux Miller",Animation,True
+2024,4,Despicable Me 4,Universal,972021410.0,Despicable Me 4,2024,tt7510222,6.2,85077.0,52.0,56.0,94.0,"Animation, Adventure, Comedy",PG,"Patrick Delage, Chris Renaud",Animation,True
+2024,5,Wicked,Universal,758729195.0,Wicked,2024,tt1262426,7.3,258310.0,73.0,88.0,160.0,"Fantasy, Musical, Romance",PG,Jon M. Chu,Fantasy,False
+2024,6,Mufasa: The Lion King,Disney,723060982.0,Mufasa: The Lion King,2024,tt13186482,6.6,85083.0,56.0,56.0,118.0,"Animation, Adventure, Drama",PG,Barry Jenkins,Animation,True
+2024,7,Dune: Part Two,Warner Bros.,715409065.0,Dune: Part Two,2024,tt15239678,8.4,797737.0,79.0,92.0,166.0,"Action, Adventure, Drama",PG-13,Denis Villeneuve,Action,True
+2024,8,Godzilla x Kong: The New Empire,Warner Bros.,572505338.0,Godzilla X Kong: The New Empire,2024,tt14539740,6.0,140945.0,47.0,54.0,115.0,"Action, Adventure, Fantasy",PG-13,Adam Wingard,Action,True
+2024,9,Kung Fu Panda 4,Universal,547689492.0,Kung Fu Panda 4,2024,tt21692408,6.3,86285.0,54.0,71.0,94.0,"Animation, Action, Adventure",PG,"Mike Mitchell, Stephanie Stine",Animation,True
+2024,10,Sonic the Hedgehog 3,Paramount,492162604.0,Sonic the Hedgehog 3,2024,tt18259086,6.9,85333.0,56.0,86.0,110.0,"Action, Adventure, Comedy",PG,Jeff Fowler,Action,True
+2025,1,Ne Zha 2,Beijing Enlight,2215690000.0,Ne Zha 2,2025,tt34956443,7.9,26099.0,68.0,91.0,144.0,"Animation, Action, Adventure",PG-13,Yu Yang,Animation,True
+2025,2,Zootopia 2,Disney,1870309291.0,Zootopia 2,2025,tt26443597,7.3,156969.0,73.0,92.0,108.0,"Animation, Adventure, Comedy",PG,"Jared Bush, Byron Howard",Animation,True
+2025,3,Avatar: Fire and Ash,20th Century,1490386712.0,Avatar: Fire and Ash,2025,tt1757678,7.2,214330.0,61.0,65.0,197.0,"Action, Adventure, Drama",PG-13,James Cameron,Action,True
+2025,4,Lilo & Stitch,Disney,1038027526.0,Lilo & Stitch,2025,tt11655566,6.7,98975.0,53.0,73.0,108.0,"Action, Adventure, Comedy",PG,Dean Fleischer Camp,Action,False
+2025,5,A Minecraft Movie,Warner Bros.,961287780.0,A Minecraft Movie,2025,tt3566834,5.6,168568.0,45.0,,101.0,"Action, Adventure, Comedy",PG,Jared Hess,Action,False
+2025,6,Jurassic World Rebirth,Universal,872428220.0,Jurassic World: Rebirth,2025,tt31036941,5.8,206889.0,50.0,50.0,133.0,"Action, Adventure, Sci-Fi",PG-13,Gareth Edwards,Action,False
+2025,7,Demon Slayer: Kimetsu no Yaiba – The Movie: Infinity Castle,Aniplex / Toho / Crunchyroll,793594078.0,Demon Slayer: Kimetsu No Yaiba Infinity Castle,2025,tt32820897,8.3,86814.0,67.0,98.0,155.0,"Animation, Action, Adventure",R,"Hikaru Kondô, Haruo Sotozaki",Animation,True
+2025,8,How to Train Your Dragon,Universal,639866451.0,How to Train Your Dragon,2025,tt26743210,7.7,142540.0,61.0,78.0,125.0,"Action, Adventure, Comedy",PG,Dean DeBlois,Action,False
+2025,9,F1,Warner Bros. / Apple,634142436.0,F1: The Movie,2025,tt16311594,7.6,396057.0,68.0,82.0,155.0,"Drama, Sport",PG-13,Joseph Kosinski,Drama,False
+2025,10,Superman,Warner Bros.,618723803.0,Superman,2025,tt5950044,7.0,443733.0,68.0,83.0,129.0,"Action, Adventure, Sci-Fi",PG-13,James Gunn,Action,False
