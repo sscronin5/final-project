@@ -1,0 +1,40 @@
+{
+  "Title": "Wolf Warrior 2",
+  "Year": "2017",
+  "Rated": "Not Rated",
+  "Released": "27 Jul 2017",
+  "Runtime": "123 min",
+  "Genre": "Action, Adventure, Drama",
+  "Director": "Jing Wu",
+  "Writer": "Jing Wu, Qun Dong, Yi Liu",
+  "Actors": "Jing Wu, Frank Grillo, Celina Jade",
+  "Plot": "China's deadliest special forces operative settles into a quiet life on the sea. When sadistic mercenaries begin targeting nearby civilians, he must leave his newfound peace behind and return to his duties as a soldier and protector.",
+  "Language": "Mandarin, English, French",
+  "Country": "China",
+  "Awards": "32 wins & 16 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTY0NjU4NjE4Nl5BMl5BanBnXkFtZTgwNjk0ODY5MjI@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "5.9/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "67%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "44/100"
+    }
+  ],
+  "Metascore": "44",
+  "imdbRating": "5.9",
+  "imdbVotes": "9,726",
+  "imdbID": "tt7131870",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$2,721,100",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

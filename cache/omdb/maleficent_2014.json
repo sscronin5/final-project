@@ -1,0 +1,40 @@
+{
+  "Title": "Maleficent",
+  "Year": "2014",
+  "Rated": "PG",
+  "Released": "30 May 2014",
+  "Runtime": "97 min",
+  "Genre": "Adventure, Drama, Family",
+  "Director": "Robert Stromberg",
+  "Writer": "Linda Woolverton, Charles Perrault, Milt Banta",
+  "Actors": "Angelina Jolie, Elle Fanning, Sharlto Copley",
+  "Plot": "A vengeful fairy is driven to curse an infant princess, only to discover that the child could be the one person who can restore peace to their troubled land.",
+  "Language": "English",
+  "Country": "United States, Canada, United Kingdom",
+  "Awards": "Nominated for 1 Oscar. 14 wins & 44 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMjAwMzAzMzExOF5BMl5BanBnXkFtZTgwOTcwMDA5MTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.9/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "54%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "56/100"
+    }
+  ],
+  "Metascore": "56",
+  "imdbRating": "6.9",
+  "imdbVotes": "428,602",
+  "imdbID": "tt1587310",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$241,410,378",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

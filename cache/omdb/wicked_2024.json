@@ -1,0 +1,40 @@
+{
+  "Title": "Wicked",
+  "Year": "2024",
+  "Rated": "PG",
+  "Released": "22 Nov 2024",
+  "Runtime": "160 min",
+  "Genre": "Fantasy, Musical, Romance",
+  "Director": "Jon M. Chu",
+  "Writer": "Winnie Holzman, Dana Fox, Gregory Maguire",
+  "Actors": "Cynthia Erivo, Ariana Grande, Jeff Goldblum",
+  "Plot": "Elphaba, a young woman ridiculed for her green skin, and Galinda, a popular girl, become friends at Shiz University in the Land of Oz. After an encounter with the Wonderful Wizard of Oz, their friendship reaches a crossroads.",
+  "Language": "English",
+  "Country": "United Kingdom, United States, Canada, Japan",
+  "Awards": "Won 2 Oscars. 127 wins & 326 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BOWMwYjYzYmMtMWQ2Ni00NWUwLTg2MzAtYzkzMDBiZDIwOTMwXkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.3/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "88%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "73/100"
+    }
+  ],
+  "Metascore": "73",
+  "imdbRating": "7.3",
+  "imdbVotes": "258,310",
+  "imdbID": "tt1262426",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$474,983,975",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

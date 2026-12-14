@@ -1,0 +1,40 @@
+{
+  "Title": "Spider-Man: No Way Home",
+  "Year": "2021",
+  "Rated": "PG-13",
+  "Released": "17 Dec 2021",
+  "Runtime": "148 min",
+  "Genre": "Action, Adventure, Fantasy",
+  "Director": "Jon Watts",
+  "Writer": "Chris McKenna, Erik Sommers, Stan Lee",
+  "Actors": "Tom Holland, Zendaya, Benedict Cumberbatch",
+  "Plot": "Peter Parker turns to Doctor Strange after his identity destroys the life he knows, but a magical mistake draws powerful outsiders into his world and forces him to confront what being Spider Man really means.",
+  "Language": "English, Tagalog",
+  "Country": "United States",
+  "Awards": "Nominated for 1 Oscar. 35 wins & 72 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMmFiZGZjMmEtMTA0Ni00MzA2LTljMTYtZGI2MGJmZWYzZTQ2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.1/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "93%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "71/100"
+    }
+  ],
+  "Metascore": "71",
+  "imdbRating": "8.1",
+  "imdbVotes": "1,079,733",
+  "imdbID": "tt10872600",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$814,866,759",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

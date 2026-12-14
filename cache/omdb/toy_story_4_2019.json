@@ -1,0 +1,40 @@
+{
+  "Title": "Toy Story 4",
+  "Year": "2019",
+  "Rated": "G",
+  "Released": "21 Jun 2019",
+  "Runtime": "100 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Josh Cooley",
+  "Writer": "John Lasseter, Andrew Stanton, Josh Cooley",
+  "Actors": "Tom Hanks, Tim Allen, Annie Potts",
+  "Plot": "When Woody, Buzz, and the gang join Bonnie on a road trip with her new craft project turned toy, Forky, the innocent little spork's antics launch Woody on a wild quest.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "Won 1 Oscar. 62 wins & 65 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTYzMDM4NzkxOV5BMl5BanBnXkFtZTgwNzM1Mzg2NzM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.6/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "96%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "84/100"
+    }
+  ],
+  "Metascore": "84",
+  "imdbRating": "7.6",
+  "imdbVotes": "331,377",
+  "imdbID": "tt1979376",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$434,038,008",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

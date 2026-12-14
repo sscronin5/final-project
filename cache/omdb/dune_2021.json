@@ -1,0 +1,40 @@
+{
+  "Title": "Dune",
+  "Year": "2021",
+  "Rated": "PG-13",
+  "Released": "22 Oct 2021",
+  "Runtime": "155 min",
+  "Genre": "Action, Adventure, Drama",
+  "Director": "Denis Villeneuve",
+  "Writer": "Jon Spaihts, Denis Villeneuve, Eric Roth",
+  "Actors": "Timoth\u00e9e Chalamet, Rebecca Ferguson, Zendaya",
+  "Plot": "Paul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. However, chaos ensues after a betrayal as forces clash to control melange, a precious resource.",
+  "Language": "English, Mandarin",
+  "Country": "Canada, United States",
+  "Awards": "Won 6 Oscars. 177 wins & 299 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNWIyNmU5MGYtZDZmNi00ZjAwLWJlYjgtZTc0ZGIxMDE4ZGYwXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.0/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "83%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "74/100"
+    }
+  ],
+  "Metascore": "74",
+  "imdbRating": "8.0",
+  "imdbVotes": "1,094,313",
+  "imdbID": "tt1160419",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$108,897,830",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

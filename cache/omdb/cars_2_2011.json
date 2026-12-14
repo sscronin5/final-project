@@ -1,0 +1,40 @@
+{
+  "Title": "Cars 2",
+  "Year": "2011",
+  "Rated": "G",
+  "Released": "24 Jun 2011",
+  "Runtime": "106 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "John Lasseter, Bradford Lewis",
+  "Writer": "John Lasseter, Bradford Lewis, Dan Fogelman",
+  "Actors": "Owen Wilson, Larry the Cable Guy, Michael Caine",
+  "Plot": "Star race car Lightning McQueen and his pal Mater head overseas to compete in the World Grand Prix race. But the road to the championship becomes rocky as Mater gets caught up in an intriguing adventure of his own: international e...",
+  "Language": "English, Japanese, Italian, French, Russian",
+  "Country": "United States, Japan, India, United Kingdom, Australia",
+  "Awards": "1 win & 19 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTUzNTc3MTU3M15BMl5BanBnXkFtZTcwMzIxNTc3NA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.2/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "40%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "57/100"
+    }
+  ],
+  "Metascore": "57",
+  "imdbRating": "6.2",
+  "imdbVotes": "265,155",
+  "imdbID": "tt1216475",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$191,452,396",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

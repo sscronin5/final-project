@@ -1,0 +1,40 @@
+{
+  "Title": "The Smurfs",
+  "Year": "2011",
+  "Rated": "PG",
+  "Released": "29 Jul 2011",
+  "Runtime": "103 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Raja Gosnell",
+  "Writer": "J. David Stem, David N. Weiss, Jay Scherick",
+  "Actors": "Hank Azaria, Katy Perry, Jonathan Winters",
+  "Plot": "When the evil wizard Gargamel chases the tiny blue Smurfs out of their village, they tumble from their magical world into New York City.",
+  "Language": "English",
+  "Country": "United States, Belgium, Canada",
+  "Awards": "2 wins & 8 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTQ4MDk4NjEzN15BMl5BanBnXkFtZTcwNzAzNTMyNA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "5.4/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "21%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "30/100"
+    }
+  ],
+  "Metascore": "30",
+  "imdbRating": "5.4",
+  "imdbVotes": "106,158",
+  "imdbID": "tt0472181",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$142,614,158",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

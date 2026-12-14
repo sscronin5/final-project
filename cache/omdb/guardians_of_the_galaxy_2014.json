@@ -1,0 +1,40 @@
+{
+  "Title": "Guardians of the Galaxy",
+  "Year": "2014",
+  "Rated": "PG-13",
+  "Released": "01 Aug 2014",
+  "Runtime": "121 min",
+  "Genre": "Action, Adventure, Comedy",
+  "Director": "James Gunn",
+  "Writer": "James Gunn, Nicole Perlman, Dan Abnett",
+  "Actors": "Chris Pratt, Vin Diesel, Bradley Cooper",
+  "Plot": "A group of intergalactic criminals must pull together to stop a fanatical warrior with plans to purge the universe.",
+  "Language": "English",
+  "Country": "United States, United Kingdom",
+  "Awards": "Nominated for 2 Oscars. 53 wins & 106 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BM2ZmNjQ2MzAtNDlhNi00MmQyLWJhZDMtNmJiMjFlOWY4MzcxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.0/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "91%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "76/100"
+    }
+  ],
+  "Metascore": "76",
+  "imdbRating": "8.0",
+  "imdbVotes": "1,387,854",
+  "imdbID": "tt2015381",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$333,718,600",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

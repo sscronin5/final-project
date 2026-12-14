@@ -1,0 +1,40 @@
+{
+  "Title": "Minions",
+  "Year": "2015",
+  "Rated": "PG",
+  "Released": "10 Jul 2015",
+  "Runtime": "91 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Kyle Balda, Pierre Coffin",
+  "Writer": "Brian Lynch",
+  "Actors": "Sandra Bullock, Jon Hamm, Michael Keaton",
+  "Plot": "Minions Stuart, Kevin, and Bob are recruited by Scarlet Overkill, a supervillain who, alongside her inventor husband Herb, hatches a plot to take over the world.",
+  "Language": "English, Spanish, Italian",
+  "Country": "United States, France, Japan",
+  "Awards": "Nominated for 1 BAFTA Award. 4 wins & 30 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BODI4NzMyNjE0MF5BMl5BanBnXkFtZTgwMTcwNzI0MzE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.4/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "55%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "56/100"
+    }
+  ],
+  "Metascore": "56",
+  "imdbRating": "6.4",
+  "imdbVotes": "290,859",
+  "imdbID": "tt2293640",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$336,045,770",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

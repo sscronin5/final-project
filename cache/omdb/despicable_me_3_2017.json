@@ -1,0 +1,40 @@
+{
+  "Title": "Despicable Me 3",
+  "Year": "2017",
+  "Rated": "PG",
+  "Released": "30 Jun 2017",
+  "Runtime": "90 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Kyle Balda, Pierre Coffin, Eric Guillon",
+  "Writer": "Cinco Paul, Ken Daurio",
+  "Actors": "Steve Carell, Kristen Wiig, Trey Parker",
+  "Plot": "Gru meets his long-lost, charming, cheerful, and more successful twin brother Dru, who wants to team up with him for one last criminal heist.",
+  "Language": "English",
+  "Country": "United States, France, Japan",
+  "Awards": "34 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNjUyNzQ2MTg3Ml5BMl5BanBnXkFtZTgwNzE4NDM3MTI@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.3/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "58%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "49/100"
+    }
+  ],
+  "Metascore": "49",
+  "imdbRating": "6.3",
+  "imdbVotes": "186,703",
+  "imdbID": "tt3469046",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$264,624,300",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

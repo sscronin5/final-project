@@ -1,0 +1,40 @@
+{
+  "Title": "Monsters University",
+  "Year": "2013",
+  "Rated": "G",
+  "Released": "21 Jun 2013",
+  "Runtime": "104 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Dan Scanlon",
+  "Writer": "Dan Scanlon, Daniel Gerson, Robert L. Baird",
+  "Actors": "Billy Crystal, John Goodman, Steve Buscemi",
+  "Plot": "A look at the relationship between Mike Wazowski and James P. \"Sully\" Sullivan during their days at Monsters University, when they weren't necessarily the best of friends.",
+  "Language": "English",
+  "Country": "United States, Canada, United Kingdom, Australia, Japan",
+  "Awards": "Nominated for 2 BAFTA Awards. 9 wins & 58 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTUyODgwMDU3M15BMl5BanBnXkFtZTcwOTM4MjcxOQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.2/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "80%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "65/100"
+    }
+  ],
+  "Metascore": "65",
+  "imdbRating": "7.2",
+  "imdbVotes": "432,011",
+  "imdbID": "tt1453405",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$268,492,764",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

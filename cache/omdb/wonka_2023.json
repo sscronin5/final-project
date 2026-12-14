@@ -1,0 +1,40 @@
+{
+  "Title": "Wonka",
+  "Year": "2023",
+  "Rated": "PG",
+  "Released": "15 Dec 2023",
+  "Runtime": "116 min",
+  "Genre": "Adventure, Comedy, Drama",
+  "Director": "Paul King",
+  "Writer": "Simon Farnaby, Paul King, Roald Dahl",
+  "Actors": "Timoth\u00e9e Chalamet, Gustave Die, Murray McArthur",
+  "Plot": "With dreams of opening a shop in a city renowned for its chocolate, a young and poor Willy Wonka discovers that the industry is run by a cartel of greedy chocolatiers.",
+  "Language": "English, Latin, French",
+  "Country": "United Kingdom, Canada, United States",
+  "Awards": "Nominated for 1 BAFTA Award. 6 wins & 45 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BM2Y1N2ZhNjctYjVhZC00MDg2LWFhNTItMzI3ZjAwZDhjYmFiXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.9/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "82%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "66/100"
+    }
+  ],
+  "Metascore": "66",
+  "imdbRating": "6.9",
+  "imdbVotes": "197,868",
+  "imdbID": "tt6166392",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$218,402,312",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

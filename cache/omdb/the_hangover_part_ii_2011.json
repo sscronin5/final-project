@@ -1,0 +1,40 @@
+{
+  "Title": "The Hangover Part II",
+  "Year": "2011",
+  "Rated": "R",
+  "Released": "26 May 2011",
+  "Runtime": "102 min",
+  "Genre": "Comedy",
+  "Director": "Todd Phillips",
+  "Writer": "Craig Mazin, Scot Armstrong, Todd Phillips",
+  "Actors": "Bradley Cooper, Zach Galifianakis, Ed Helms",
+  "Plot": "Two years after the bachelor party in Las Vegas, Phil, Stu, Alan, and Doug jet to Thailand for Stu's wedding, but Stu's plan for subdued pre-wedding brunch goes seriously awry.",
+  "Language": "English, Thai",
+  "Country": "United States",
+  "Awards": "5 wins & 18 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTM2MTM4MzY2OV5BMl5BanBnXkFtZTcwNjQ3NzI4NA@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.5/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "35%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "44/100"
+    }
+  ],
+  "Metascore": "44",
+  "imdbRating": "6.5",
+  "imdbVotes": "587,261",
+  "imdbID": "tt1411697",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$254,464,305",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

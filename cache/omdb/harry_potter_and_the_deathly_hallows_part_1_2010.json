@@ -1,0 +1,40 @@
+{
+  "Title": "Harry Potter and the Deathly Hallows: Part 1",
+  "Year": "2010",
+  "Rated": "PG-13",
+  "Released": "19 Nov 2010",
+  "Runtime": "146 min",
+  "Genre": "Adventure, Family, Fantasy",
+  "Director": "David Yates",
+  "Writer": "Steve Kloves, J.K. Rowling",
+  "Actors": "Daniel Radcliffe, Emma Watson, Rupert Grint",
+  "Plot": "Harry Potter is tasked with the dangerous and seemingly impossible task of locating and destroying Voldemort's remaining Horcruxes. Harry must rely on Ron and Hermione more than ever, but dark forces threaten to tear them apart.",
+  "Language": "English, Latin",
+  "Country": "United Kingdom, United States",
+  "Awards": "Nominated for 2 Oscars. 16 wins & 55 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTQ2OTE1Mjk0N15BMl5BanBnXkFtZTcwODE3MDAwNA@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.7/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "77%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "65/100"
+    }
+  ],
+  "Metascore": "65",
+  "imdbRating": "7.7",
+  "imdbVotes": "676,561",
+  "imdbID": "tt0926084",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$296,374,621",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

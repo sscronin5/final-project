@@ -1,0 +1,36 @@
+{
+  "Title": "Star Wars: The Force Awakens",
+  "Year": "2015",
+  "Rated": "N/A",
+  "Released": "18 Dec 2015",
+  "Runtime": "N/A",
+  "Genre": "Action, Adventure, Fantasy",
+  "Director": "N/A",
+  "Writer": "Alan Dean Foster",
+  "Actors": "Marc Thompson",
+  "Plot": "An audiobook of 'Star Wars: The Force Awakens' narrated by Marc Thompson.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "1 nomination total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYWE3ODExM2YtNzFiNy00OGMzLTlkZTktMWQzZDZjZDBlNTg0XkEyXkFqcGc@._V1_QL75_UY562_CR53,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "5.8/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "93%"
+    }
+  ],
+  "Metascore": "N/A",
+  "imdbRating": "5.8",
+  "imdbVotes": "347",
+  "imdbID": "tt29895037",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "N/A",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

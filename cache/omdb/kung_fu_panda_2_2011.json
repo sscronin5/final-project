@@ -1,0 +1,40 @@
+{
+  "Title": "Kung Fu Panda 2",
+  "Year": "2011",
+  "Rated": "PG",
+  "Released": "26 May 2011",
+  "Runtime": "90 min",
+  "Genre": "Animation, Action, Adventure",
+  "Director": "Jennifer Yuh Nelson",
+  "Writer": "Jonathan Aibel, Glenn Berger, Ethan Reiff",
+  "Actors": "Jack Black, Angelina Jolie, Jackie Chan",
+  "Plot": "Po and his friends fight to stop a peacock villain from conquering China with a deadly new weapon, but first the Dragon Warrior must come to terms with his past.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "Nominated for 1 Oscar. 5 wins & 47 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYmIxMGYzMTUtZDQzYy00ODc4LWE1YzQtZGMwYTc0YTYyYTE0XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.3/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "82%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "67/100"
+    }
+  ],
+  "Metascore": "67",
+  "imdbRating": "7.3",
+  "imdbVotes": "364,674",
+  "imdbID": "tt1302011",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$165,249,063",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

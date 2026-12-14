@@ -1,0 +1,40 @@
+{
+  "Title": "Alice in Wonderland",
+  "Year": "2010",
+  "Rated": "PG",
+  "Released": "05 Mar 2010",
+  "Runtime": "108 min",
+  "Genre": "Adventure, Family, Fantasy",
+  "Director": "Tim Burton",
+  "Writer": "Linda Woolverton, Lewis Carroll",
+  "Actors": "Mia Wasikowska, Johnny Depp, Helena Bonham Carter",
+  "Plot": "Nineteen-year-old Alice returns to the magical world from her childhood adventure, where she reunites with her old friends and learns of her true destiny: to end the Red Queen's reign of terror.",
+  "Language": "English",
+  "Country": "United States, Italy, Canada, Japan, United Kingdom",
+  "Awards": "Won 2 Oscars. 35 wins & 65 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYjgxMTQ3NjMtOTI1Yy00Yzg4LWJlNWQtMjFkNjVlYjU0OWIyXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.4/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "51%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "53/100"
+    }
+  ],
+  "Metascore": "53",
+  "imdbRating": "6.4",
+  "imdbVotes": "473,243",
+  "imdbID": "tt1014759",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$334,191,110",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

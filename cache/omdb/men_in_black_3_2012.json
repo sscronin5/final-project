@@ -1,0 +1,40 @@
+{
+  "Title": "Men in Black 3",
+  "Year": "2012",
+  "Rated": "PG-13",
+  "Released": "25 May 2012",
+  "Runtime": "106 min",
+  "Genre": "Action, Adventure, Comedy",
+  "Director": "Barry Sonnenfeld",
+  "Writer": "Etan Cohen, Lowell Cunningham",
+  "Actors": "Will Smith, Tommy Lee Jones, Josh Brolin",
+  "Plot": "Agent J travels in time to M.I.B.'s early days in 1969 to stop an alien from assassinating his friend Agent K and changing history.",
+  "Language": "English, Ukrainian",
+  "Country": "United States, United Arab Emirates, Canada",
+  "Awards": "2 wins & 14 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTU2NTYxODcwMF5BMl5BanBnXkFtZTcwNDk1NDY0Nw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.8/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "67%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "58/100"
+    }
+  ],
+  "Metascore": "58",
+  "imdbRating": "6.8",
+  "imdbVotes": "416,590",
+  "imdbID": "tt1409024",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$179,020,854",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

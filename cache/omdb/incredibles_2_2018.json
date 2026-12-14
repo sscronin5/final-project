@@ -1,0 +1,40 @@
+{
+  "Title": "Incredibles 2",
+  "Year": "2018",
+  "Rated": "PG",
+  "Released": "15 Jun 2018",
+  "Runtime": "118 min",
+  "Genre": "Animation, Action, Adventure",
+  "Director": "Brad Bird",
+  "Writer": "Brad Bird",
+  "Actors": "Craig T. Nelson, Holly Hunter, Sarah Vowell",
+  "Plot": "The Incredibles family takes on a new mission which involves a change in family roles: Bob Parr (Mr. Incredible) must manage the house while his wife Helen (Elastigirl) goes out to save the world.",
+  "Language": "English",
+  "Country": "United States, Japan",
+  "Awards": "Nominated for 1 Oscar. 14 wins & 81 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTEzNzY0OTg0NTdeQTJeQWpwZ15BbWU4MDU3OTg3MjUz._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.5/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "93%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "80/100"
+    }
+  ],
+  "Metascore": "80",
+  "imdbRating": "7.5",
+  "imdbVotes": "378,710",
+  "imdbID": "tt3606756",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$608,581,744",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

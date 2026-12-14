@@ -1,0 +1,40 @@
+{
+  "Title": "Frozen",
+  "Year": "2013",
+  "Rated": "PG",
+  "Released": "27 Nov 2013",
+  "Runtime": "102 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Chris Buck, Jennifer Lee",
+  "Writer": "Jennifer Lee, Hans Christian Andersen, Chris Buck",
+  "Actors": "Kristen Bell, Idina Menzel, Jonathan Groff",
+  "Plot": "Fearless optimist Anna teams up with rugged mountain man Kristoff and his loyal reindeer Sven in an epic journey to find Anna's sister Elsa, whose icy powers have trapped the kingdom of Arendelle in eternal winter.",
+  "Language": "English",
+  "Country": "United States, Japan",
+  "Awards": "Won 2 Oscars. 84 wins & 61 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTQ1MjQwMTE5OF5BMl5BanBnXkFtZTgwNjk3MTcyMDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.4/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "89%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "75/100"
+    }
+  ],
+  "Metascore": "75",
+  "imdbRating": "7.4",
+  "imdbVotes": "722,633",
+  "imdbID": "tt2294629",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$400,738,009",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

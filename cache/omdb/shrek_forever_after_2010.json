@@ -1,0 +1,40 @@
+{
+  "Title": "Shrek Forever After",
+  "Year": "2010",
+  "Rated": "PG",
+  "Released": "21 May 2010",
+  "Runtime": "93 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Mike Mitchell",
+  "Writer": "Josh Klausner, Darren Lemke, William Steig",
+  "Actors": "Mike Myers, Cameron Diaz, Eddie Murphy",
+  "Plot": "Rumpelstiltskin tricks a mid-life crisis burdened Shrek into allowing himself to be erased from existence and cast in a dark alternate timeline where Rumpelstiltskin rules supreme.",
+  "Language": "English",
+  "Country": "United States, France",
+  "Awards": "1 win & 13 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTY0OTU1NzkxMl5BMl5BanBnXkFtZTcwMzI2NDUzMw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.4/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "58%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "58/100"
+    }
+  ],
+  "Metascore": "58",
+  "imdbRating": "6.4",
+  "imdbVotes": "250,316",
+  "imdbID": "tt0892791",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$238,736,787",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}
