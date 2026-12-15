@@ -1,10 +1,5 @@
-"""Unit tests for the cleaning functions in code/transform.py.  Run:  pytest"""
+"""Unit tests for the cleaning functions in code/transform.py.  Run:  pytest tests"""
 import math
-import sys
-from pathlib import Path
-
-# make code/ importable no matter where pytest is run from
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "code"))
 
 from transform import (clean_column_name, clean_money, parse_rating,
                        get_rating, parse_runtime, looks_like_sequel)

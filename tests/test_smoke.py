@@ -32,7 +32,8 @@ def test_scrape_runs():
     assert "Saved 160 rows" in result.stdout
 
 
-@pytest.mark.skipif(not (ROOT / ".env").exists(), reason="needs an OMDb key in .env")
+@pytest.mark.skipif(not (ROOT / ".env").exists() and not (ROOT / "cache" / "omdb").exists(),
+                    reason="needs an OMDb key in .env, or the saved answers in cache/omdb/")
 def test_omdb_runs():
     result = run("omdb.py")                       # uses cache/, so no API calls on reruns
     assert result.returncode == 0, result.stderr
@@ -51,6 +52,7 @@ def test_clean_data_looks_right():
     assert films["worldwide_gross"].notna().all()
     assert (films["worldwide_gross"] > 100_000_000).all()      # every top-10 film made $100M+
     assert films["year"].between(2010, 2025).all()
+    assert (films["imdb_votes"] >= 1000).all()                 # no promo clips matched by mistake
 
 
 def test_streamlit_app_runs():

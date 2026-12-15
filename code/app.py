@@ -23,6 +23,33 @@ RATINGS = {
     "Metacritic (critics, 0-100)": "metacritic",
     "IMDb (audiences, 0-10)": "imdb_rating",
 }
+# what each rating measures - shown in the legend at the top of the page
+RATING_INFO = {
+    "rotten_tomatoes": {
+        "name": "Rotten Tomatoes",
+        "who": "Professional critics",
+        "scale": "0-100%",
+        "how": "Each critic's review counts as a thumbs-up or thumbs-down. "
+               "The score is the percentage of critics who gave a thumbs-up.",
+        "measures": "How many critics liked it, not how much.",
+    },
+    "metacritic": {
+        "name": "Metacritic",
+        "who": "Professional critics",
+        "scale": "0-100",
+        "how": "Each critic's review is turned into a 0-100 score, and "
+               "Metacritic takes a weighted average of those scores.",
+        "measures": "How much critics liked it, on average.",
+    },
+    "imdb_rating": {
+        "name": "IMDb",
+        "who": "Regular viewers (IMDb users)",
+        "scale": "1-10",
+        "how": "Anyone with an IMDb account can rate a film from 1 to 10. "
+               "IMDb shows a weighted average of those votes.",
+        "measures": "How much audiences liked it.",
+    },
+}
 ORIGINAL, SEQUEL = "Original", "Sequel / franchise"
 COLORS = {ORIGINAL: "#257de0", SEQUEL: "#f47230"}    # colorblind-safe blue / orange
 
@@ -63,6 +90,29 @@ def describe_r(r: float) -> str:
     return f"{strength} {direction} link" if size >= 0.1 else "no real link"
 
 
+def show_rating_legend(films: pd.DataFrame):
+    """One card per rating: who rates, the scale, how it's calculated,
+    and its correlation with box office across ALL films (ignores the filters)."""
+    with st.expander("How the three ratings work", expanded=True):
+        cards = st.columns(3)
+        for card, (rating_col, info) in zip(cards, RATING_INFO.items()):
+            with card.container(border=True):
+                st.markdown(f"**{info['name']}**")
+                st.caption(f"{info['who']} · scale {info['scale']}")
+                st.write(info["how"])
+                st.markdown(f"*Measures:* {info['measures']}")
+                r = correlation(films, rating_col)
+                st.metric("r with box office (all films)",
+                          "n/a" if np.isnan(r) else f"{r:.2f}")
+        st.caption(
+            "Why they differ: a crowd-pleaser that every critic calls \"pretty good\" can "
+            "score very high on Rotten Tomatoes (almost everyone gave a thumbs-up) but only "
+            "average on Metacritic (nobody called it a masterpiece). "
+            "**r** runs from -1 to 1: near 0 means no link between the rating and box office, "
+            "closer to 1 means higher-rated films tend to earn more."
+        )
+
+
 @st.cache_data
 def load_data() -> pd.DataFrame:
     return add_columns(pd.read_csv(CLEAN_FILE))
@@ -80,6 +130,7 @@ def main():
         st.error("No cleaned data yet. Run scrape.py, omdb.py and transform.py first.")
         st.stop()
     films = load_data()
+    show_rating_legend(films)
 
     # filters in one row above the charts
     c1, c2, c3, c4 = st.columns([2, 2, 3, 2])

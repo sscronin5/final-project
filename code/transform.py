@@ -149,6 +149,13 @@ def main():
         print("Check these - OMDb year is far from the box office year (wrong match?):")
         print(far_years[["year", "title", "omdb_title", "omdb_year"]].to_string(index=False))
 
+    # A real top-10 film has thousands of IMDb votes. A promo clip or Q&A video
+    # with the same title has a few hundred - so few votes means a wrong match.
+    few_votes = films[films["imdb_votes"].isna() | (films["imdb_votes"] < 1000)]
+    if len(few_votes):
+        print("Check these - very few IMDb votes (OMDb may have matched a clip or promo):")
+        print(few_votes[["year", "title", "omdb_title", "imdb_votes"]].to_string(index=False))
+
     films.to_csv(CLEAN_FILE, index=False)
     print(f"Saved {CLEAN_FILE}")
 

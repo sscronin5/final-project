@@ -2100,37 +2100,41 @@
     "wiki_year": 2014
   },
   {
-    "Title": "Star Wars: The Force Awakens",
+    "Title": "Star Wars: Episode VII - The Force Awakens",
     "Year": "2015",
-    "Rated": "N/A",
+    "Rated": "PG-13",
     "Released": "18 Dec 2015",
-    "Runtime": "N/A",
-    "Genre": "Action, Adventure, Fantasy",
-    "Director": "N/A",
-    "Writer": "Alan Dean Foster",
-    "Actors": "Marc Thompson",
-    "Plot": "An audiobook of 'Star Wars: The Force Awakens' narrated by Marc Thompson.",
+    "Runtime": "138 min",
+    "Genre": "Action, Adventure, Sci-Fi",
+    "Director": "J.J. Abrams",
+    "Writer": "Lawrence Kasdan, J.J. Abrams, Michael Arndt",
+    "Actors": "Daisy Ridley, John Boyega, Oscar Isaac",
+    "Plot": "As a new threat to the galaxy rises, Rey, a desert scavenger, and Finn, an ex-stormtrooper, must join Han Solo and Chewbacca to search for the one hope of restoring peace.",
     "Language": "English",
-    "Country": "United States",
-    "Awards": "1 nomination total",
-    "Poster": "https://m.media-amazon.com/images/M/MV5BYWE3ODExM2YtNzFiNy00OGMzLTlkZTktMWQzZDZjZDBlNTg0XkEyXkFqcGc@._V1_QL75_UY562_CR53,0,380,562_.jpg",
+    "Country": "United States, United Kingdom",
+    "Awards": "Nominated for 5 Oscars. 64 wins & 140 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTAzODEzNDAzMl5BMl5BanBnXkFtZTgwMDU1MTgzNzE@._V1_QL75_UY562_CR1,0,380,562_.jpg",
     "Ratings": [
       {
         "Source": "Internet Movie Database",
-        "Value": "5.8/10"
+        "Value": "7.7/10"
       },
       {
         "Source": "Rotten Tomatoes",
         "Value": "93%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "80/100"
       }
     ],
-    "Metascore": "N/A",
-    "imdbRating": "5.8",
-    "imdbVotes": "347",
-    "imdbID": "tt29895037",
+    "Metascore": "80",
+    "imdbRating": "7.7",
+    "imdbVotes": "1,036,701",
+    "imdbID": "tt2488496",
     "Type": "movie",
     "DVD": "N/A",
-    "BoxOffice": "N/A",
+    "BoxOffice": "$936,662,225",
     "Production": "N/A",
     "Website": "N/A",
     "Response": "True",
@@ -2936,33 +2940,41 @@
     "wiki_year": 2016
   },
   {
-    "Title": "Star Wars: The Last Jedi Cast Live Q&A",
+    "Title": "Star Wars: Episode VIII - The Last Jedi",
     "Year": "2017",
-    "Rated": "N/A",
-    "Released": "01 Dec 2017",
-    "Runtime": "26 min",
-    "Genre": "Short, Talk-Show",
-    "Director": "N/A",
-    "Writer": "N/A",
-    "Actors": "John Boyega, Gwendoline Christie, Laura Dern",
-    "Plot": "N/A",
+    "Rated": "PG-13",
+    "Released": "15 Dec 2017",
+    "Runtime": "152 min",
+    "Genre": "Action, Adventure, Fantasy",
+    "Director": "Rian Johnson",
+    "Writer": "Rian Johnson, George Lucas",
+    "Actors": "Daisy Ridley, John Boyega, Mark Hamill",
+    "Plot": "Rey develops her abilities with the help of Luke Skywalker as the Resistance prepares for battle against the First Order.",
     "Language": "English",
     "Country": "United States",
-    "Awards": "N/A",
-    "Poster": "https://m.media-amazon.com/images/M/MV5BNzBkODVkNTUtNDBiOC00Y2ZiLWExMjAtODc0YzA4YTZmZDkwXkEyXkFqcGc@._V1_QL75_UY562_CR3,0,380,562_.jpg",
+    "Awards": "Nominated for 4 Oscars. 26 wins & 100 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjQ1MzcxNjg4N15BMl5BanBnXkFtZTgwNzgwMjY4MzI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Ratings": [
       {
         "Source": "Internet Movie Database",
-        "Value": "4.0/10"
+        "Value": "6.8/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "91%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "84/100"
       }
     ],
-    "Metascore": "N/A",
-    "imdbRating": "4.0",
-    "imdbVotes": "74",
-    "imdbID": "tt7769872",
+    "Metascore": "84",
+    "imdbRating": "6.8",
+    "imdbVotes": "728,311",
+    "imdbID": "tt2527336",
     "Type": "movie",
     "DVD": "N/A",
-    "BoxOffice": "N/A",
+    "BoxOffice": "$620,181,382",
     "Production": "N/A",
     "Website": "N/A",
     "Response": "True",
@@ -3852,33 +3864,41 @@
     "wiki_year": 2019
   },
   {
-    "Title": "Frozen 2 - Priyanka Chopra Jonas and Parineeti Chopra - Promo",
+    "Title": "Frozen II",
     "Year": "2019",
-    "Rated": "N/A",
-    "Released": "15 Nov 2019",
-    "Runtime": "N/A",
-    "Genre": "Short",
-    "Director": "Neha Lohia",
-    "Writer": "N/A",
-    "Actors": "Priyanka Chopra Jonas, Parineeti Chopra",
-    "Plot": "N/A",
-    "Language": "Hindi",
-    "Country": "India",
-    "Awards": "N/A",
-    "Poster": "https://m.media-amazon.com/images/M/MV5BODAzNTc5MmEtYmZmMi00MDA1LTgwMTgtYjliMGU2MjNmZjllXkEyXkFqcGdeQXVyMTIzNTQ2Njg3._V1_SX300.jpg",
+    "Rated": "PG",
+    "Released": "22 Nov 2019",
+    "Runtime": "103 min",
+    "Genre": "Animation, Adventure, Comedy",
+    "Director": "Chris Buck, Jennifer Lee",
+    "Writer": "Jennifer Lee, Hans Christian Andersen, Chris Buck",
+    "Actors": "Kristen Bell, Idina Menzel, Josh Gad",
+    "Plot": "Anna, Elsa, Kristoff, Olaf and Sven leave Arendelle to travel to the ancient autumnal forest of an enchanted land. They set out to find the origin of Elsa's powers in order to save their kingdom.",
+    "Language": "English",
+    "Country": "United States, Japan",
+    "Awards": "Nominated for 1 Oscar. 18 wins & 95 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZTE1YjlmZjctNjIwNi00NDQ0LTlmMzgtYWZkY2RkZTMwNTdmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Ratings": [
       {
         "Source": "Internet Movie Database",
-        "Value": "3.9/10"
+        "Value": "6.8/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "77%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "64/100"
       }
     ],
-    "Metascore": "N/A",
-    "imdbRating": "3.9",
-    "imdbVotes": "31",
-    "imdbID": "tt13138624",
+    "Metascore": "64",
+    "imdbRating": "6.8",
+    "imdbVotes": "224,199",
+    "imdbID": "tt4520988",
     "Type": "movie",
     "DVD": "N/A",
-    "BoxOffice": "N/A",
+    "BoxOffice": "$477,373,578",
     "Production": "N/A",
     "Website": "N/A",
     "Response": "True",
@@ -4012,28 +4032,41 @@
     "wiki_year": 2019
   },
   {
-    "Title": "Live from the Red Carpet of Star Wars: The Rise of Skywalker",
+    "Title": "Star Wars: Episode IX - The Rise of Skywalker",
     "Year": "2019",
-    "Rated": "N/A",
-    "Released": "16 Dec 2019",
-    "Runtime": "126 min",
-    "Genre": "N/A",
-    "Director": "Steve Meyer",
-    "Writer": "N/A",
-    "Actors": "J.J. Abrams, John Boyega, Madlyn Burkert",
-    "Plot": "N/A",
+    "Rated": "PG-13",
+    "Released": "20 Dec 2019",
+    "Runtime": "141 min",
+    "Genre": "Action, Adventure, Fantasy",
+    "Director": "J.J. Abrams",
+    "Writer": "Chris Terrio, J.J. Abrams, Derek Connolly",
+    "Actors": "Daisy Ridley, John Boyega, Oscar Isaac",
+    "Plot": "The surviving Resistance faces the First Order once again.",
     "Language": "English",
-    "Country": "United States",
-    "Awards": "N/A",
-    "Poster": "https://m.media-amazon.com/images/M/MV5BZjA2NWIyODgtYWNmMS00NjVmLTg2N2MtMWI5ZDVkZTY2OGNkXkEyXkFqcGc@._V1_SX300.jpg",
-    "Ratings": [],
-    "Metascore": "N/A",
-    "imdbRating": "N/A",
-    "imdbVotes": "N/A",
-    "imdbID": "tt11464830",
+    "Country": "United States, United Kingdom",
+    "Awards": "Nominated for 3 Oscars. 21 wins & 56 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BODg5ZTNmMTUtYThlNy00NjljLWE0MGUtYmQ1NDg4NWU5MjQ1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+      {
+        "Source": "Internet Movie Database",
+        "Value": "6.3/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "51%"
+      },
+      {
+        "Source": "Metacritic",
+        "Value": "53/100"
+      }
+    ],
+    "Metascore": "53",
+    "imdbRating": "6.3",
+    "imdbVotes": "552,157",
+    "imdbID": "tt2527338",
     "Type": "movie",
     "DVD": "N/A",
-    "BoxOffice": "N/A",
+    "BoxOffice": "$515,202,542",
     "Production": "N/A",
     "Website": "N/A",
     "Response": "True",

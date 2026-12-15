@@ -40,6 +40,12 @@ TITLE_OVERRIDES = {
     "Demon Slayer: Kimetsu no Yaiba Mugen Train": "tt11032374",
     "Shock Wave 2": "tt9597838",
     "The Wandering Earth 2": "tt13539646",
+    # These titles DID match something, but the wrong thing (a promo clip, a Q&A
+    # video, a red-carpet special). Found by checking films with very few IMDb votes.
+    "Star Wars: The Force Awakens": "tt2488496",
+    "Star Wars: The Last Jedi": "tt2527336",
+    "Star Wars: The Rise of Skywalker": "tt2527338",
+    "Frozen 2": "tt4520988",
 }
 
 
@@ -61,6 +67,11 @@ def call_omdb(params: dict, path: Path) -> dict:
     """Ask OMDb one question. Use the cached answer in `path` if we already asked."""
     if path.exists():
         return json.loads(path.read_text())
+
+    # Only need a key for a real API call - cached answers work without one,
+    # so someone without a key can still run the pipeline from the cache.
+    if not API_KEY:
+        raise SystemExit("No OMDB_API_KEY found. Copy .env.example to .env and paste your key.")
 
     response = requests.get(OMDB_URL, params={"apikey": API_KEY, **params}, timeout=30)
     response.raise_for_status()
@@ -103,9 +114,6 @@ def lookup_movie(title: str, year: int) -> dict:
 
 
 def main():
-    if not API_KEY:
-        raise SystemExit("No OMDB_API_KEY found. Copy .env.example to .env and paste your key.")
-
     films = pd.read_csv(RAW_FILE)
     results = []
     for _, row in films.iterrows():
