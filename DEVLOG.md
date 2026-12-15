@@ -1,7 +1,7 @@
-# Dev log
+# DEV LOG
 
 Short notes on what I tried, what broke, what I changed, and problems fixed with AI or AI errors.
-I got this idea initially from AI to help track my progress as I completed the assignment
+I got this idea initially from Claude to help track my progress as I completed the assignment
 
 ## Stage 1: scrape Wikipedia
 - scrape.py downloads 160 films "<year> in film" (10 per year) from the pages 2010-2025
@@ -92,58 +92,89 @@ Structure of app.py
   - load_data(): reads the CSV once (cached)
   - main(): builds the page (legend, filters, numbers, charts, table)
 
-## Problems getting Streamlit to run
+## Problems getting Streamlit (and the dev container) to run
 - Problem 1: browser said "localhost refused to connect" at localhost:18501
   - Streamlit was actually running fine (terminal said "Uvicorn server started
     on 0.0.0.0:8501")
   - Checked the PORTS tab in VS Code: container port 8501 is forwarded to
-    localhost:38501, not 18501
+    localhost:38501, not 18501 (also in .devcontainer/docker-compose.yml)
   - Fix: open localhost:38501, or use the "Streamlit Run: Current File" button
     from the template's launch.json
-  - Dead end: I also checked my Mac's proxy settings because Chrome suggested
-    it. Not the problem, since localhost never leaves my computer.
+
 - Problem 2: dashboard crashed with OSError: [Errno 5] Input/output error
   - The traceback ended inside .venv/, reading a package file, not in my code
-  - Cause: I had made a .venv in /workspace (Claude's first setup steps told me
-    to). That folder is shared from my Mac into Docker, and reading lots of
-    small package files across it failed
-  - Fix: deactivate, rm -rf .venv, pip install -r requirements.txt (everything
-    was already installed in the container's Python), then switched the VS Code
-    interpreter to /usr/local/bin/python
-  - AI was wrong here: the venv instructions didn't fit my professor's dev
-    container. How I figured that out: ...
-- What I learned: ...
+  - What I thought the cause was: I had made a .venv in /workspace (Claude's
+    first setup steps told me to), and reading package files from it failed
+  - Fix at the time: deactivate, rm -rf .venv, pip install -r requirements.txt
+    (everything was already installed in the container's Python), then
+    switched the VS Code interpreter to /usr/local/bin/python
+  - Claude was wrong here: the venv instructions didn't fit my professor's dev
+    container, and the first explanation of the error was incomplete
 
+- Problem 3: the SAME OSError came back (the real cause)
+  - pytest: 18 passed, 1 failed. test_omdb_runs crashed reading a cached file
+    in cache/omdb/, not anything in .venv, so the venv was a symptom, not the cause
+  - Real cause: Finder > Get Info said "Where: iCloud Drive > Desktop". iCloud
+    can keep files only online, and Docker can't download them, so reads failed
+  - Fix: committed + pushed as a backup, moved the project to
+    ~/Projects-Python/final-project (not synced), deleted the old container in
+    Docker Desktop (it still pointed at the Desktop folder), then "Dev
+    Containers: Rebuild and Reopen in Container" + pip install -r requirements.txt
+  - Result: all 19 tests pass
 
+- What I learned: This step in particular made me question some of the foundations and techniques that Claude AI used to solve my problems. I delt with the `OSError` and thought that Claude would be able to help me solve it in a quick manner, but it ended up throwing me for a loop that I needed to keep fixing.
 
-
-## Dec 14 - Readme
-- Filled in readme.md: description, how to run, data sources, limitations,
-  AI use statement
+## Final code review + wrong matches
+- Looked through all the code and data before filming
+- Found 4 films where OMDb matched the WRONG thing (very few IMDb votes):
+  - Star Wars: The Last Jedi -> "Cast Live Q&A" video (74 votes)
+  - Frozen 2 -> a promo clip (31 votes)
+  - Star Wars: The Rise of Skywalker -> "Live from the Red Carpet" special
+  - Star Wars: The Force Awakens -> a different entry with the same title (347 votes)
+- I noticed it because of the outliers on the IMDb chart: films earning over $1B
+  with IMDb ratings around 4
+- Fix: added their IMDb IDs to TITLE_OVERRIDES, added a check in transform.py that
+  flags any film with fewer than 1,000 IMDb votes, and a smoke test for the same
+- Other cleanup: API key only needed for new API calls (cache works without one),
+  added .env.example, added .DS_Store to .gitignore, removed extra setup lines
+  from test_transform.py
+- Added a ratings legend to the top of the dashboard (who rates, scale, how each
+  score is calculated, r for each rating)
 
 ## Results (from the dashboard)
-- r for Rotten Tomatoes vs gross: ...
-- r for Metacritic vs gross: ...
-- r for IMDb vs gross: ...
-- Higher median gross: originals or sequels? ...
-- My answer to "do critics predict the box office?": ...
+| Rating | r before fix | r after fix | Median: originals | Median: sequels |
+|---|---|---|---|---|
+| Rotten Tomatoes (critics) | 0.16 | 0.16 | 77.5% | 77.0% |
+| Metacritic (critics) | 0.15 | 0.17 | 65 | 64 |
+| IMDb (audiences) | 0.15 | 0.25 | 7.05 | 7.10 |
+| Median gross | | | $0.78B | $0.87B |
+- Higher median gross: sequels, about $90M more, with almost the same ratings
+- Fixing the 4 wrong matches is what revealed that audiences (IMDb) line up with
+  box office better than critics. Before the fix, all three looked the same
+- Medians didn't change after the fix but r did, because correlation is very
+  sensitive to a few extreme values and medians aren't
 
-## What I'd improve next (gap analysis)
-- Only top 10 per year, so no flops. ...
-- looks_like_sequel guesses from the title (misses remakes, flags reboots). ...
-- Gross not adjusted for inflation; COVID years 2020-21 are unusual. ...
-- Other ideas: ...
+My answer to "do critics predict the box office?": No, I don't think that critics predict the box office, but I do think that there are trends in which movies people liked more than others. There is a lot more information that is needed to be taken into account in this situation. It is hard enough to say that a poorly rated movie did not do well overall. There is a lot more to include in this decision whether it was "a good movie" or not. Franchise movies did prove to be one of the best rated movies and made the most amount of money.
 
-## Dec 14 - The real cause of the I/O errors
-- After deleting .venv, pytest still failed: test_omdb_runs hit the same
-  OSError [Errno 5], this time reading a cached file in cache/omdb/
-- So the venv was a symptom, not the cause
-- Real cause: the project was in iCloud Drive > Desktop. iCloud can keep
-  files only in the cloud, and Docker can't download them, so reads failed
-- Fix: moved the project to ~/Projects-Python/final-project (not synced),
-  deleted the old container in Docker Desktop, rebuilt the dev container
-- Result: all 19 tests pass
-- What I learned: ...
+## Results: Streamlit charts (Rotten Tomatoes, Metacritic, IMDb)
+- Scatter (rating vs gross): a big cloud, not a line. Films with mediocre ratings
+  still made over $1B, and almost every film above $2B is a sequel
+- Bar charts (originals vs sequels): sequels earn more ($0.87B vs $0.78B), but
+  critics AND audiences rate them the same, so the extra money isn't from quality
+- Line chart (average rating by year): no long-term trend, most years between
+  about 68% and 80% on Rotten Tomatoes
+  - 2011 lowest (~54%): The Smurfs 21%, Twilight Breaking Dawn 1 25%, Pirates 4
+    32%, Transformers 3 35%, Hangover II 35%, Cars 2 40%. Still top 10!
+  - 2023 highest (~83%): Barbie, Oppenheimer, Spider-Verse, Mission: Impossible
+  - Each point is only ~10 films, so one or two movies swing a year by a lot
+- Missing scores: OMDb has no Rotten Tomatoes score for 7 films and no
+  Metacritic score for 8, mostly Chinese films from 2020-2022 (COVID years)
+- Rotten Tomatoes vs Metacritic: RT counts how MANY critics liked a film,
+  Metacritic averages how MUCH they liked it, so a crowd-pleaser can score
+  high on RT but only average on Metacritic
 
----------------------------------------------
-## RESULTS -- Streamlit Graphing (rotten tomatoes, metacritics, IMDb)
+## What I'd improve next (gap analysis, in order)
+1. Only top 10 per year, I didn't include more movies from each year which may have given me more information and insight at the end. This is the biggest weakness because it limits the whole question. Next time I would collect the top 50-100 films per year.
+2. Missing critic scores (2020-2022 Chinese films) -> fill gaps from a second source or do more research in the long run. This would provide more than NaN in my data. 
+3. looks_like_sequel guesses from the title (misses remakes like The Lion King, and flags reboots like Spider-Man: Homecoming) -> use real franchise/collection data
+4. No statistical test, so I can't say the $90M sequel gap isn't chance. Gross $$ was not adjusted for inflation and data in other countries (Chinese/Japanese films) during COVID years 2020-21 were unusual
